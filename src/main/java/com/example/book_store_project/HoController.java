@@ -11,6 +11,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class HoController {
     @GetMapping
     public String hi(){
-        return "hi";
+        return "hihi";
     }
 }
