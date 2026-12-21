@@ -36,3 +36,7 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### 설정 파일 (공개 저장소에서 내림) ###
+src/main/resources/application.yaml
+.github/workflows/deploy.yml
