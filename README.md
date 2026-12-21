@@ -14,11 +14,11 @@
 |---|---|
 | `src/main/java/com/example/book_store_project/BookStoreProjectApplication.java` | 스프링 부트 시작 클래스 |
 | `src/main/java/com/example/book_store_project/HoController.java` | `/v1/hi` 확인용 컨트롤러 |
-| `src/main/resources/application.yaml` | DB, JPA, 파일 업로드, S3 설정 |
 | `Dockerfile` | 멀티 스테이지 이미지 빌드, 8080 포트, 헬스체크 |
-| `.github/workflows/deploy.yml` | ECR push, ECS 태스크 정의 갱신, 배포 워크플로 |
 | `qodana.yaml` | Qodana 코드 분석 설정 |
 
+설정 파일(`src/main/resources/application.yaml`)과 배포 워크플로(`.github/workflows/deploy.yml`)는 공개 저장소에서 내려 두었습니다.
+
 ## 실행
-PostgreSQL을 `localhost:5432`에 띄운 뒤 IntelliJ에서 `BookStoreProjectApplication`을 실행하거나 `./gradlew bootRun`을 사용합니다. 접속 정보는 `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD` 환경변수로 바꿀 수 있습니다.
+`src/main/resources/application.yaml`에 DB 접속 정보를 넣고 PostgreSQL을 띄운 뒤 IntelliJ에서 `BookStoreProjectApplication`을 실행하거나 `./gradlew bootRun`을 사용합니다. 접속 정보는 `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD` 환경변수로 바꿀 수 있습니다.
 Docker로는 `docker build -t bookstore .`로 이미지를 만듭니다.
